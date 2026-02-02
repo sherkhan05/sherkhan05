@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Shaheer 👋
 
-<!--
-**sherkhan05/sherkhan05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI & Machine Learning Engineer interested in building intelligent systems that solve real-world problems.
 
-Here are some ideas to get you started:
+### 🔧 Tech Stack
+- Python
+- TensorFlow / PyTorch
+- scikit-learn
+- NLP
+- LLM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I’m Working On
+- Machine learning models for prediction & classification
+- NLP-based applications
+- AI automation and data-driven workflows
+
+### 🎯 Goals
+- Build production-ready Ai/ML systems  
+- Improve model efficiency & performance  
+- Learn deployment and real-world AI engineering
+
+### 📫 Let’s Connect
+- GitHub: @sherkhan05
+- LinkedIn: www.linkedin.com/in/shaheer-abdullah-ai-engineer
