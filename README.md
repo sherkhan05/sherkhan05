@@ -42,7 +42,7 @@ I'm an AI & Machine Learning Engineer interested in building intelligent systems
 * NLP-based applications
 * AI automation and data-driven workflows
 
-### 🎯 Goals
+### 🚀 My Journey So Far
 * Build production-ready AI/ML systems  
 * Improve model efficiency & performance  
 * Learn deployment and real-world AI engineering
